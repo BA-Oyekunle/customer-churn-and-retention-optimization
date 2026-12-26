@@ -217,7 +217,7 @@ The application loads previously trained model artifacts and processed datasets.
 Clone the repository:
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone <https://github.com/BA-Oyekunle/customer-churn-and-retention-optimization>
 cd "Customer Churn and Retention Optimization"
 ```
 
