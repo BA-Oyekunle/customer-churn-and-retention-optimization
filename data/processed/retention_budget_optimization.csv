@@ -1,0 +1,4 @@
+Budget_Scenario,Customer_Capacity,Selected_Customers,Intervention_Spend,Expected_Contribution_Value,Expected_Net_Value,Unused_Capacity,Selection_Rate,Net_Value_Per_Spend,Contribution_Per_Spend
+10% Capacity,112,112,3360,6783.52,3423.52,0,100.0,1.018904761904762,2.018904761904762
+20% Capacity,225,225,6750,11771.84,5021.84,0,100.0,0.7439762962962964,1.7439762962962964
+30% Capacity,338,295,8850,14123.27,5273.27,43,87.27810650887574,0.5958497175141243,1.5958497175141244

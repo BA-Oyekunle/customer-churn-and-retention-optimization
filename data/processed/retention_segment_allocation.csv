@@ -1,0 +1,7 @@
+Customer_Segment,Selected_Customers,Expected_Net_Value,Budget_Scenario
+"Established, High-Value Customers",13,360.06,10% Capacity
+"High-Risk, Short-Tenure Customers",99,3063.45,10% Capacity
+"Established, High-Value Customers",44,752.04,20% Capacity
+"High-Risk, Short-Tenure Customers",181,4269.8,20% Capacity
+"Established, High-Value Customers",71,842.94,30% Capacity
+"High-Risk, Short-Tenure Customers",224,4430.33,30% Capacity
